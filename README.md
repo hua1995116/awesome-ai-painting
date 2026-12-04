@@ -194,6 +194,7 @@ AI这样把NB写在脸上，它在玩一种很新的艺术
 |Maze.Guru|免费 |https://maze.guru |
 
 
+|faceswapai|免费|https://faceswapai.com/?utm_source=awesome-ai-painting|
 
 ### 🚴🏻 国内
 
