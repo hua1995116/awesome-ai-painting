@@ -161,10 +161,10 @@ AI这样把NB写在脸上，它在玩一种很新的艺术
 ## 4. 可使用绘画的平台
 
 ### 📪 国外
-- [Banana Pro AI](https://bananaproai.app/) - 在线 AI 图像生成与多图一致性编辑平台，支持高精度文字渲染、角色一致性与多参考图融合创作。
 
 |Name                   | Tags   |URL                                                                                                                       |
 |-----------------------|-----------|-----------------------------------------------------------------------------------------------------------|
+|Banana Pro AI|多图一致性编辑与文字渲染|https://bananaproai.app/|
 |midjourney             |新用户免费20次|https://www.midjourney.com/                                                                                                    |
 |wombo.art              |免费      |https://app.wombo.art/                                                                                                         |
 |Google Colab           |免费      |https://colab.research.google.com/github/huggingface/notebooks/blob/main/diffusers/stable_diffusion.ipynb#scrollTo=yEErJFjlrSWS|
