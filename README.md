@@ -197,6 +197,7 @@ AI这样把NB写在脸上，它在玩一种很新的艺术
 
 ### 🚴🏻 国内
 
+- [SoftSky 免费 AI 生图 & 生视频资源雷达](https://wool.softsky.site/free-image-ai) - 实时聚合全球每日免费积分 AI 绘画与生视频平台，每 10 分钟自动测活去重，免登录直达（[开源导航仓](https://github.com/441777523/softsky-ai-free-radar)）。
 1.泛类AI绘画产品
 
 |Name                                                      | 价格  |URL                                                                                          |
