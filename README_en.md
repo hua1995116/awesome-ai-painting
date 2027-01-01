@@ -172,6 +172,7 @@ Overview:
 |novelai-colab version  |Free              |https://github.com/acheong08/Diffusion-ColabUI                                                                             |
 |novelai-colab version 2|Free              |https://github.com/JingShing/novelai-colab-ver                                                                             |
 |Maze.Guru              |Free              |https://maze.guru                                                                                                          |
+|LightCanvas AI         |Free AI image generation, no sign-up, no watermark|https://lightcanvasai.com/en/                                                                                              |
 
 ### 🚴🏻 Chinese
 
